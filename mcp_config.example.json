@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "rigol-ds2302a": {
+      "command": "/path/to/rigol-ds2302a-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "rigol_mcp.server"
+      ],
+      "env": {
+        "RIGOL_HOST": "192.168.1.100",
+        "RIGOL_PORT": "5555",
+        "RIGOL_TIMEOUT": "5.0",
+        "RIGOL_OUTPUT_DIR": "/path/to/rigol-ds2302a-mcp/captures"
+      }
+    }
+  }
+}
